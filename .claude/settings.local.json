@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rustup show *)",
+      "Bash(rustup toolchain *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
