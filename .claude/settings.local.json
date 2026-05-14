@@ -3,7 +3,10 @@
     "allow": [
       "Bash(rustup show *)",
       "Bash(rustup toolchain *)",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(git *)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh -T git@github.com)"
     ]
   }
 }
